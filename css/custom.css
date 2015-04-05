@@ -1,0 +1,54 @@
+
+body {
+ 	font-family: 'Merriweather', serif;
+}
+h1,h2,h3,h4 {
+	font-family: "Dosis", "HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+img {
+	width: 100%;
+}
+
+.sans {
+	font-family: 'Dosis', sans-serif;
+	font-weight: 300;
+}
+
+.sans-bold {
+	font-family: 'Dosis', sans-serif;
+	font-weight: 600;
+}
+
+.serif {
+ 	font-family: 'Merriweather', serif;
+}
+
+
+.header-image {
+	padding: 20px 20px 35px 35px;
+	min-height: 500px;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-position: left top;
+	background-color: #000;
+}
+
+.header-image.img-0 {
+	background-image: url("img/header-920x500.png");
+}
+
+#header-logo {
+	/*min-height: 200px;
+	min-width: 200px;
+	max-height: 500px;
+	max-width: 500px;
+	*/
+	background-image: url("img/logo-1500x1500.png");	
+	background-repeat: no-repeat;
+	background-position: left bottom;
+	background-size: 140px 140px;
+	width: 500px;
+	height: 500px;
+}
+
