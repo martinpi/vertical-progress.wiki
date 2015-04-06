@@ -29,21 +29,15 @@
       <div class="row">
         <div class="two columns">&nbsp;</div>
         <div class="eight columns">
-    
-            <div id="header-logo"><h2>{{ page.title }}</h2></div>
-
-          <h4><a href="{{ wiki.base_path }}Home.html">Home</a></h4>
+            <a href="{{ wiki.base_path }}Home.html"><div id="header">&nbsp;
+            </div></a>
+            <hr />
+            <h4>{{ page.title }}</h4>
+            <hr />
         </div>
         <div class="two columns">&nbsp;</div>
       </div>
-<!--       <div class="row">
-        <div class="two columns">&nbsp;</div>
-        <div class="eight columns">
-          <h2>{{ page.title }}</h2>
-        </div>
-        <div class="two columns">&nbsp;</div>
-      </div>
- -->      <div class="row">
+      <div class="row">
         <div class="two columns">&nbsp;</div>
         <div class="eight columns">{{ page.content }}</div>
         <div class="two columns">&nbsp;</div>
@@ -51,37 +45,12 @@
       <div class="row">
         <div class="two columns">&nbsp;</div>
           <div class="eight columns">
-            <small>{{ page.date }}</small>
+            <div id="footer">
+              <small>{{ page.date }}</small>
+            </div>
           </div>
         <div class="two columns">&nbsp;</div>
       </div>
     </div>
-
-
-<!--     <div id="main">
-      <div class="site">
-        <div id="guides">
-          <div class="guide">
-            <div class="main">
-              <div class="actions">
-                <div>
-                  <a href="{{ wiki.base_path }}Home.html">Home</a>
-                </div>
-              </div>
-              <h1>{{ page.title }}</h1>
-              <div class="content wikistyle gollum {{ page.format }}">
-                {{ page.content }}
-              </div>
-            </div>
-          </div>
-          <div class="admin">
-            <div style="float: left;">
-              <small>{{ page.date }}</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
- -->  
   </body>
 </html>
