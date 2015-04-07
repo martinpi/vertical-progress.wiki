@@ -1,23 +1,26 @@
+## Pages added
+
+- Secrets of Raetikon 
+- Yet It Moves
+- Chasing Aurora
+- Electroplankton revisited: A Meta-Review
+- DiGRA-MusicGames
+- Eludamos-GTA
+- Eludamos-Fallout
+
 ## Pages to add
 
-- Secrets of Raetikon
 - Story of Raetikon -> Rename
-- Chasing Aurora
-- Yet It Moves
 - Globetrotters
-- Papers (each alone)
-- Eludamos-Electroplankton
-- Eludamos-Fallout
-- Eludamos-GTA
-- DiGRA-MusicGames
 - Player-EmotionsAndPlayer
 - FROG-PlayingMusicPlayingGames
 - HLL-TheBorderland
 - MediaTerra-Appropriation
 - Monochrom-PinballHistory
 - Dissertation
-- MGNT – HPST – MNCH
-- New Babylon
+- MGNT 
+– HPST 
+– BLCK
 - FAZE
 - Obvious
 - Ocean Floor
