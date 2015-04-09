@@ -7,25 +7,25 @@
 - DiGRA-MusicGames
 - Eludamos-GTA
 - Eludamos-Fallout
+- HLL-TheBorderland
+- MediaTerra-Appropriation
+- FROG-PlayingMusicPlayingGames
+- Monochrom-PinballHistory
+- Clones & Drones
 
 ## Pages to add
 
 - Story of Raetikon -> Rename
 - Globetrotters
 - Player-EmotionsAndPlayer
-- FROG-PlayingMusicPlayingGames
-- HLL-TheBorderland
-- MediaTerra-Appropriation
-- Monochrom-PinballHistory
 - Dissertation
 - MGNT 
 – HPST 
 – BLCK
 - FAZE
-- Obvious
+- The Danish Mountains
 - Ocean Floor
 - The Silence
-- Clones & Drones
 - Bagatelle Concrete
 - Seven Mile Boots
 - Approximating a Steam Engine

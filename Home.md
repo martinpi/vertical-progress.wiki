@@ -1,1 +1,1 @@
-Welcome to the digital playground of [Martin Pichlmair](Me). This is a place of wonder that will grow over time. A panopticon of interactive experiences may be found in the labyrinthean bowels of this wiki.
+Welcome to the digital playground of [Martin Pichlmair](Me). This is a place of wonder that will grow over time. A panopticon of interactive experiences may be found in the labyrinthean [bowels of this wiki](Ingredients.html).
