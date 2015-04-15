@@ -6,13 +6,13 @@ Throughout 2014 I ran a sadly short-lived series of events called FAZE together 
 - FAZE.TWO It's All Fluxus Until Someone Cries
 - FAZE.THREE Acoustic Architecture
 
-![Faze 0](img/projects/faze0.jpeg)
-![Faze 1](img/projects/faze1.jpeg)
-![Faze 2](img/projects/faze2.jpeg)
-![Faze 3](img/projects/faze3.jpeg)
-![Faze 4](img/projects/faze4.jpeg)
-![Faze 5](img/projects/faze5.jpeg)
-![Faze 6](img/projects/faze6.jpeg)
+![Faze 0](img/projects/faze0.jpg)
+![Faze 1](img/projects/faze1.jpg)
+![Faze 2](img/projects/faze2.jpg)
+![Faze 3](img/projects/faze3.jpg)
+![Faze 4](img/projects/faze4.jpg)
+![Faze 5](img/projects/faze5.jpg)
+![Faze 6](img/projects/faze6.jpg)
 
 Images by [Karin Jarnig](http://www.emotionstante.com)
 
