@@ -20,23 +20,19 @@
 - Radio Flare
 - Radio Flare REDUX
 - Zombies vs. Sheep
+- Globetrotters
+- The Danish Mountains
+- Seven Mile Boots
+- Lichtzeile
 
 ## Pages to add
 
-- Story of Raetikon -> Rename
-- Globetrotters
 - Dissertation
+- Story of Raetikon -> Rename
 - MGNT 
 – HPST 
 – BLCK
-- The Danish Mountains
-- Ocean Floor
-- The Silence
-- Seven Mile Boots
-- Vireal
-- Lichtzeile
+- NVRS
 - PIONEER
 - Blek
-- Enlightenment
-- Red Star
 - Ginkgo
