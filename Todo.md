@@ -24,15 +24,16 @@
 - The Danish Mountains
 - Seven Mile Boots
 - Lichtzeile
+- Ginkgo
+- MGNT 
+– HPST 
+– BLCK
+- NVRS
+- DIZE
 
 ## Pages to add
 
 - Dissertation
 - Story of Raetikon -> Rename
-- MGNT 
-– HPST 
-– BLCK
-- NVRS
 - PIONEER
 - Blek
-- Ginkgo
