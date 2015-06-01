@@ -7,4 +7,4 @@ Minimalist distraction-free camera for taking hipster images that are saved dire
 ![Image 2](img/projects/HPST2.jpg)
 ![Image 3](img/projects/HPST3.jpg)
 
-[Download](https://itunes.apple.com/us/app/blck/id981120191?ls=1&mt=8)
+[Download](https://itunes.apple.com/us/app/hpst/id981120197?ls=1&mt=8)
