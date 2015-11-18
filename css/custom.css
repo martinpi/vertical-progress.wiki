@@ -27,7 +27,7 @@ hr {
 }
 
 #header {
-	background-image: url("../img/logo-1500x1500.png");
+	background-image: url("../img/logo-1500x1500-thin.png");
 	background-repeat: no-repeat;
 	background-position: top center;
 	background-size: 150px 150px;
@@ -46,7 +46,12 @@ hr {
 
 
 #footer {
-	height: 300px;	
+	background-image: url("../img/logo-1500x1500-thin.png");
+	background-repeat: no-repeat;
+	background-position: bottom center;
+	background-size: 75px 75px;
+	margin: 40px;
+	height: 400px;
 }
 
 .icon {
